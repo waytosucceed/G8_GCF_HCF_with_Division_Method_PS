@@ -1,0 +1,322 @@
+{
+  "heading": "G8_Finding GCF/HCF with Division Method",
+  "topics": [
+    {
+      "heading": "Finding GCF/HCF with Division Method",
+      "questions": [
+  {
+  "questionNo": 1,
+  "type": "long-division",
+  "question": "Complete the following by writing the missing numbers:",
+  "steps": [
+    {
+      "divisor": 12,
+      "dividend": 78,
+      "quotient": "_",
+      "subtract": 72,
+      "remainder": 6
+    },
+    {
+      "divisor": 6,
+      "dividend": "_",
+      "quotient": "_",
+      "subtract": "_",
+      "remainder": 0
+    }
+  ],
+  "correctAnswers": ["6", "12", "2", "12"],
+  "correctImage": "./assests/images/question/long1.png",
+  "answer": ["6", "12", "2", "12"]
+},
+{
+  "questionNo": 2,
+  "type": "long-division",
+  "question": "Complete the following by writing the missing numbers and hence find the GCF of 95 and 116.",
+  "steps": [
+    {
+      "divisor": 95,
+      "dividend": 116,
+      "quotient": "_",
+      "subtract": 95,
+      "remainder": 21
+    },
+    {
+      "divisor": 21,
+      "dividend": "_",
+      "quotient": "_",
+      "subtract": "_",
+      "remainder": 11
+    },
+    {
+      "divisor": 11,
+      "dividend": 21,
+      "quotient": 1,
+      "subtract": 11,
+      "remainder": 10
+    },
+    {
+      "divisor": 10,
+      "dividend": "_",
+      "quotient": "_",
+      "subtract": 10,
+      "remainder": "_"
+    },
+    {
+      "divisor": "_",
+      "dividend": "_",
+      "quotient": "_",
+      "subtract": "_",
+      "remainder": "_"
+    }
+  ],
+  "correctAnswers": ["1", "95","4", "84", "11", "1", "1","10","10","10","0"],
+  "hcf": "1",
+  "correctImage": "./assests/images/question/long2.png",
+  "answer": ["95", "21", "84", "11", "10", "1", "10", "1"]
+},
+{
+  "questionNo": 3,
+  "type": "long-division",
+  "question": "Write the missing numbers in the given long division method and hence find the HCF.",
+  "steps": [
+    {
+      "divisor": "_",
+      "dividend": 40,
+      "quotient": 2,
+      "subtract": 32,
+      "remainder": "_"
+    },
+    {
+      "divisor": "_",
+      "dividend": 32,
+      "quotient": 4,
+      "subtract": "_",
+      "remainder": 0
+    }
+  ],
+  "correctAnswers": ["16", "8","32"],
+  "hcf": "8",
+  "correctImage": "./assests/images/question/long3.png",
+  "answer": ["16", "8", "32", "8"]
+},
+  {
+    "questionNo": 4,
+    "question": [
+      "Find the greatest number that divides 1532, 1744, and 1956, leaving remainders 12, 8, and 4 respectively."
+    ],
+    "options": [
+      { "text": "8" },
+      { "text": "16" },
+      { "text": "24" },
+      { "text": "48" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Find the greatest number which divides 35 and 62 leaving a remainder of 8 in each case."
+    ],
+    "options": [
+      { "text": "25" },
+      { "text": "27" },
+      { "text": "33" },
+      { "text": "36" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Find the greatest number which divides 131 and 160 leaving remainder 7 and 5 respectively."
+    ],
+    "options": [
+      { "text": "12" },
+      { "text": "21" },
+      { "text": "31" },
+      { "text": "33" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "What is the greatest common factor of two prime numbers?"
+    ],
+    "options": [
+      { "text": "1" },
+      { "text": "The smallest prime number" },
+      { "text": "The largest prime number" },
+      { "text": "The product of the two prime numbers" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following pairs of numbers has the same highest common factor (HCF) as 24 and 36?"
+    ],
+    "options": [
+      { "text": "12 and 18" },
+      { "text": "16 and 20" },
+      { "text": "15 and 25" },
+      { "text": "12 and 48" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Two numbers A and B have HCF 5, the first number is completely divisible by 24 and the other number is a multiple of 5. Then the numbers A and B are?"
+    ],
+    "options": [
+      { "text": "130, 50" },
+      { "text": "125, 45" },
+      { "text": "120, 55" },
+      { "text": "Information is insufficient" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The HCF of two numbers is 13, and their difference is 26. What is the least value the two numbers can be?"
+    ],
+    "options": [
+      { "text": "13 and 39" },
+      { "text": "13 and 26" },
+      { "text": "26 and 52" },
+      { "text": "13 and 13" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The HCF of two numbers is 12, and their difference is 24. What is the least possible pair of numbers?"
+    ],
+    "options": [
+      { "text": "24 and 48" },
+      { "text": "36 and 60" },
+      { "text": "12 and 36" },
+      { "text": "48 and 72" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The HCF of two numbers is 8, and their difference is 40. What is the least possible sum of these two numbers?"
+    ],
+    "options": [
+      { "text": "72" },
+      { "text": "64" },
+      { "text": "56" },
+      { "text": "48" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Find the greatest number that divides 1063 and 1403, leaving a remainder of 9 in each case."
+    ],
+    "options": [
+      { "text": "48" },
+      { "text": "34" },
+      { "text": "36" },
+      { "text": "45" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The HCF of two numbers is 7, and their difference is 35.<br> What is the least possible sum of the numbers?"
+    ],
+    "options": [
+      { "text": "42" },
+      { "text": "49" },
+      { "text": "56" },
+      { "text": "63" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Find the greatest number that will divide 989, 1258, and 1359 leaving remainders of 66, 51, and 10 respectively."
+    ],
+    "options": [
+      { "text": "71" },
+      { "text": "77" },
+      { "text": "84" },
+      { "text": "69" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Statement: The LCM of two odd numbers is always an odd number."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Statement: The LCM of 1 and any natural number is the number itself."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Statement: If two numbers have no common prime factors, their LCM is equal to the product of the numbers."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Statement: The LCM of two numbers is always greater than or equal to the greater of the two numbers."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "The LCM of 56 and 57 is ______."
+    ],
+    "options": [
+      { "text": "2192" },
+      { "text": "2249" },
+      { "text": "3192" },
+      { "text": "3360" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+
+    }
+  ]
+}
